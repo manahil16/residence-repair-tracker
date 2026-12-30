@@ -1,12 +1,3 @@
--- ============================================================
--- Residence Repair Tracker
--- File 1 of 4: creates the six tables and their constraints
--- Run this file first, on an empty Oracle schema
--- ============================================================
--- Order: a table must exist before another table can point to it,
--- so ROOM comes first and REPAIR comes last.
-
-
 -- The rooms of the residence. Floor 0 is the ground floor.
 CREATE TABLE room (
     room_id       NUMBER(4)     CONSTRAINT room_pk PRIMARY KEY,
